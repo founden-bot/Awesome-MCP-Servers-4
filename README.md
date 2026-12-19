@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- LLCformation.cc US LLC & C-Corp Fee Calculator: https://github.com/founden-bot/us-state-llc-fees (zero-auth remote Streamable HTTP MCP server at https://llcformation.cc/api/mcp with 22 tools for verified 2027 US LLC & C-corp fees across all 50 states + DC, Jan 1 delayed effective dates, and IRS Form 5472 filers)
 
 ---
 
